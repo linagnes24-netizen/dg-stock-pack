@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "id": "2026-12-23-0656e5a55d81",
-  "tradeDate": "2026-12-23",
-  "generatedAt": "2026-12-24T02:28:33.765Z",
-  "requestedBefore": "2026-12-24",
+  "id": "2026-12-24-6893f97f044a",
+  "tradeDate": "2026-12-24",
+  "generatedAt": "2026-12-25T02:29:00.758Z",
+  "requestedBefore": "2026-12-25",
   "unitShares": 1000,
   "universe": "上市＋上櫃普通股；收盤價 × 當日發行股數；排除 ETF、權證、特別股、TDR；限具有效收盤價標的",
   "rankingMethod": "close-times-issued-shares",
   "sources": [
-    "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261223&type=ALLBUT0999&response=json",
-    "https://www.twse.com.tw/rwd/zh/fund/MI_QFIIS?date=20261223&selectType=ALLBUT0999&response=json",
-    "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026/12/23&response=json",
+    "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261224&type=ALLBUT0999&response=json",
+    "https://www.twse.com.tw/rwd/zh/fund/MI_QFIIS?date=20261224&selectType=ALLBUT0999&response=json",
+    "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026/12/24&response=json",
     "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
     "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O"
   ],
@@ -19,54 +19,54 @@
       "code": "2330",
       "name": "台積電",
       "market": "TWSE",
-      "closeCents": 206500,
+      "closeCents": 212000,
       "issuedShares": 25932364970,
-      "marketCap": 53550333663050,
+      "marketCap": 54976613736400,
       "rank": 1
     },
     {
       "code": "2454",
       "name": "聯發科",
       "market": "TWSE",
-      "closeCents": 351000,
+      "closeCents": 351500,
       "issuedShares": 1604923907,
-      "marketCap": 5633282913570,
+      "marketCap": 5641307533105,
       "rank": 2
     },
     {
       "code": "2317",
       "name": "鴻海",
       "market": "TWSE",
-      "closeCents": 21950,
+      "closeCents": 22500,
       "issuedShares": 14028648626,
-      "marketCap": 3079288373407,
+      "marketCap": 3156445940850,
       "rank": 3
     },
     {
       "code": "2308",
       "name": "台達電",
       "market": "TWSE",
-      "closeCents": 99000,
+      "closeCents": 103500,
       "issuedShares": 2597543329,
-      "marketCap": 2571567895710,
+      "marketCap": 2688457345515,
       "rank": 4
     },
     {
       "code": "3711",
       "name": "日月光投控",
       "market": "TWSE",
-      "closeCents": 49650,
+      "closeCents": 50800,
       "issuedShares": 4488089243,
-      "marketCap": 2228336309150,
+      "marketCap": 2279949335444,
       "rank": 5
     },
     {
       "code": "2881",
       "name": "富邦金",
       "market": "TWSE",
-      "closeCents": 12550,
+      "closeCents": 12450,
       "issuedShares": 14007364952,
-      "marketCap": 1757924301476,
+      "marketCap": 1743916936524,
       "rank": 6
     },
     {
@@ -82,171 +82,171 @@
       "code": "2882",
       "name": "國泰金",
       "market": "TWSE",
-      "closeCents": 9420,
+      "closeCents": 9550,
       "issuedShares": 14669210128,
-      "marketCap": 1381839594058,
+      "marketCap": 1400909567224,
       "rank": 8
     },
     {
       "code": "2412",
       "name": "中華電",
       "market": "TWSE",
-      "closeCents": 16950,
+      "closeCents": 17000,
       "issuedShares": 7757446545,
-      "marketCap": 1314887189378,
+      "marketCap": 1318765912650,
       "rank": 9
     },
     {
       "code": "2382",
       "name": "廣達",
       "market": "TWSE",
-      "closeCents": 28950,
+      "closeCents": 29600,
       "issuedShares": 4107627432,
-      "marketCap": 1189158141564,
+      "marketCap": 1215857719872,
       "rank": 10
     },
     {
       "code": "2383",
       "name": "台光電",
       "market": "TWSE",
-      "closeCents": 309000,
+      "closeCents": 325000,
       "issuedShares": 358321114,
-      "marketCap": 1107212242260,
+      "marketCap": 1164543620500,
       "rank": 11
     },
     {
       "code": "2891",
       "name": "中信金",
       "market": "TWSE",
-      "closeCents": 5520,
+      "closeCents": 5640,
       "issuedShares": 19675932806,
-      "marketCap": 1086111490891,
+      "marketCap": 1109722610258,
       "rank": 12
     },
     {
       "code": "2303",
       "name": "聯電",
       "market": "TWSE",
-      "closeCents": 8210,
+      "closeCents": 8230,
       "issuedShares": 12596612480,
-      "marketCap": 1034181884608,
+      "marketCap": 1036701207104,
       "rank": 13
-    },
-    {
-      "code": "3037",
-      "name": "欣興",
-      "market": "TWSE",
-      "closeCents": 53200,
-      "issuedShares": 1643873216,
-      "marketCap": 874540550912,
-      "rank": 14
     },
     {
       "code": "6669",
       "name": "緯穎",
       "market": "TWSE",
-      "closeCents": 154500,
+      "closeCents": 167500,
       "issuedShares": 560199772,
-      "marketCap": 865508647740,
+      "marketCap": 938334618100,
+      "rank": 14
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "market": "TWSE",
+      "closeCents": 56100,
+      "issuedShares": 1643873216,
+      "marketCap": 922212874176,
       "rank": 15
     },
     {
-      "code": "2408",
-      "name": "南亞科",
+      "code": "3017",
+      "name": "奇鋐",
       "market": "TWSE",
-      "closeCents": 27650,
-      "issuedShares": 3098627894,
-      "marketCap": 856770612691,
+      "closeCents": 232500,
+      "issuedShares": 392543007,
+      "marketCap": 912662491275,
       "rank": 16
     },
     {
       "code": "2345",
       "name": "智邦",
       "market": "TWSE",
-      "closeCents": 149500,
+      "closeCents": 159000,
       "issuedShares": 561117897,
-      "marketCap": 838871256015,
+      "marketCap": 892177456230,
       "rank": 17
-    },
-    {
-      "code": "3017",
-      "name": "奇鋐",
-      "market": "TWSE",
-      "closeCents": 211500,
-      "issuedShares": 392543007,
-      "marketCap": 830228459805,
-      "rank": 18
-    },
-    {
-      "code": "2885",
-      "name": "元大金",
-      "market": "TWSE",
-      "closeCents": 5760,
-      "issuedShares": 14110832053,
-      "marketCap": 812783926253,
-      "rank": 19
     },
     {
       "code": "3443",
       "name": "創意",
       "market": "TWSE",
-      "closeCents": 603000,
+      "closeCents": 644500,
       "issuedShares": 134011911,
-      "marketCap": 808091823330,
+      "marketCap": 863706766395,
+      "rank": 18
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "market": "TWSE",
+      "closeCents": 27000,
+      "issuedShares": 3098627894,
+      "marketCap": 836629531380,
+      "rank": 19
+    },
+    {
+      "code": "2885",
+      "name": "元大金",
+      "market": "TWSE",
+      "closeCents": 5810,
+      "issuedShares": 14110832053,
+      "marketCap": 819839342279,
       "rank": 20
     },
     {
       "code": "2887",
       "name": "台新新光金",
       "market": "TWSE",
-      "closeCents": 3145,
+      "closeCents": 3210,
       "issuedShares": 25115061997,
-      "marketCap": 789868699806,
+      "marketCap": 806193490104,
       "rank": 21
     },
     {
       "code": "6505",
       "name": "台塑化",
       "market": "TWSE",
-      "closeCents": 7500,
+      "closeCents": 7660,
       "issuedShares": 9525959652,
-      "marketCap": 714446973900,
+      "marketCap": 729688509343,
       "rank": 22
-    },
-    {
-      "code": "2395",
-      "name": "研華",
-      "market": "TWSE",
-      "closeCents": 81300,
-      "issuedShares": 872082015,
-      "marketCap": 709002678195,
-      "rank": 23
     },
     {
       "code": "3653",
       "name": "健策",
       "market": "TWSE",
-      "closeCents": 448000,
+      "closeCents": 492500,
       "issuedShares": 147203558,
-      "marketCap": 659471939840,
+      "marketCap": 724977523150,
+      "rank": 23
+    },
+    {
+      "code": "2395",
+      "name": "研華",
+      "market": "TWSE",
+      "closeCents": 80700,
+      "issuedShares": 872082015,
+      "marketCap": 703770186105,
       "rank": 24
     },
     {
       "code": "2327",
       "name": "國巨*",
       "market": "TWSE",
-      "closeCents": 31900,
+      "closeCents": 32300,
       "issuedShares": 2063128462,
-      "marketCap": 658137979378,
+      "marketCap": 666390493226,
       "rank": 25
     },
     {
       "code": "2884",
       "name": "玉山金",
       "market": "TWSE",
-      "closeCents": 3700,
+      "closeCents": 3670,
       "issuedShares": 17723510471,
-      "marketCap": 655769887427,
+      "marketCap": 650452834286,
       "rank": 26
     },
     {
@@ -262,99 +262,99 @@
       "code": "6446",
       "name": "藥華藥",
       "market": "TWSE",
-      "closeCents": 144500,
+      "closeCents": 144000,
       "issuedShares": 422434636,
-      "marketCap": 610418049020,
+      "marketCap": 608305875840,
       "rank": 28
     },
     {
       "code": "2357",
       "name": "華碩",
       "market": "TWSE",
-      "closeCents": 78100,
+      "closeCents": 78500,
       "issuedShares": 742760280,
-      "marketCap": 580095778680,
+      "marketCap": 583066819800,
       "rank": 29
     },
     {
       "code": "2603",
       "name": "長榮",
       "market": "TWSE",
-      "closeCents": 25650,
+      "closeCents": 25600,
       "issuedShares": 2165042996,
-      "marketCap": 555333528474,
+      "marketCap": 554251006976,
       "rank": 30
     },
     {
-      "code": "3008",
-      "name": "大立光",
+      "code": "2059",
+      "name": "川湖",
       "market": "TWSE",
-      "closeCents": 384500,
-      "issuedShares": 131617842,
-      "marketCap": 506070602490,
+      "closeCents": 552500,
+      "issuedShares": 95297072,
+      "marketCap": 526516322800,
       "rank": 31
     },
     {
       "code": "2880",
       "name": "華南金",
       "market": "TWSE",
-      "closeCents": 3545,
+      "closeCents": 3665,
       "issuedShares": 14056134739,
-      "marketCap": 498289976498,
+      "marketCap": 515157338184,
       "rank": 32
     },
     {
-      "code": "2059",
-      "name": "川湖",
+      "code": "3008",
+      "name": "大立光",
       "market": "TWSE",
-      "closeCents": 522000,
-      "issuedShares": 95297072,
-      "marketCap": 497450715840,
+      "closeCents": 387000,
+      "issuedShares": 131617842,
+      "marketCap": 509361048540,
       "rank": 33
-    },
-    {
-      "code": "2890",
-      "name": "永豐金",
-      "market": "TWSE",
-      "closeCents": 3195,
-      "issuedShares": 15432168721,
-      "marketCap": 493057790636,
-      "rank": 34
     },
     {
       "code": "3231",
       "name": "緯創",
       "market": "TWSE",
-      "closeCents": 14350,
+      "closeCents": 14700,
       "issuedShares": 3429842250,
-      "marketCap": 492182362875,
+      "marketCap": 504186810750,
+      "rank": 34
+    },
+    {
+      "code": "2890",
+      "name": "永豐金",
+      "market": "TWSE",
+      "closeCents": 3265,
+      "issuedShares": 15432168721,
+      "marketCap": 503860308741,
       "rank": 35
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "market": "TWSE",
+      "closeCents": 21500,
+      "issuedShares": 2276107763,
+      "marketCap": 489363169045,
+      "rank": 36
     },
     {
       "code": "2883",
       "name": "凱基金",
       "market": "TWSE",
-      "closeCents": 2805,
+      "closeCents": 2865,
       "issuedShares": 16974612475,
-      "marketCap": 476137879924,
-      "rank": 36
-    },
-    {
-      "code": "2344",
-      "name": "華邦電",
-      "market": "TWSE",
-      "closeCents": 10000,
-      "issuedShares": 4720490802,
-      "marketCap": 472049080200,
+      "marketCap": 486322647409,
       "rank": 37
     },
     {
       "code": "2892",
       "name": "第一金",
       "market": "TWSE",
-      "closeCents": 3265,
+      "closeCents": 3255,
       "issuedShares": 14379468650,
-      "marketCap": 469489651423,
+      "marketCap": 468051704557,
       "rank": 38
     },
     {
@@ -367,40 +367,22 @@
       "rank": 39
     },
     {
-      "code": "2301",
-      "name": "光寶科",
+      "code": "2344",
+      "name": "華邦電",
       "market": "TWSE",
-      "closeCents": 20100,
-      "issuedShares": 2276107763,
-      "marketCap": 457497660363,
+      "closeCents": 9810,
+      "issuedShares": 4720490802,
+      "marketCap": 463080147676,
       "rank": 40
-    },
-    {
-      "code": "5274",
-      "name": "信驊",
-      "market": "TPEx",
-      "closeCents": 1062000,
-      "issuedShares": 41582953,
-      "marketCap": 441610960860,
-      "rank": 41
-    },
-    {
-      "code": "2379",
-      "name": "瑞昱",
-      "market": "TWSE",
-      "closeCents": 85600,
-      "issuedShares": 515512641,
-      "marketCap": 441278820696,
-      "rank": 42
     },
     {
       "code": "7769",
       "name": "鴻勁",
       "market": "TWSE",
-      "closeCents": 244500,
+      "closeCents": 245000,
       "issuedShares": 179930000,
-      "marketCap": 439928850000,
-      "rank": 43
+      "marketCap": 440828500000,
+      "rank": 41
     },
     {
       "code": "1216",
@@ -409,6 +391,24 @@
       "closeCents": 7700,
       "issuedShares": 5682015421,
       "marketCap": 437515187417,
+      "rank": 42
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "market": "TWSE",
+      "closeCents": 83000,
+      "issuedShares": 515512641,
+      "marketCap": 427875492030,
+      "rank": 43
+    },
+    {
+      "code": "5274",
+      "name": "信驊",
+      "market": "TPEx",
+      "closeCents": 965000,
+      "issuedShares": 41582953,
+      "marketCap": 401275496450,
       "rank": 44
     },
     {
@@ -421,130 +421,148 @@
       "rank": 45
     },
     {
-      "code": "1301",
-      "name": "台塑",
-      "market": "TWSE",
-      "closeCents": 5820,
-      "issuedShares": 6365740781,
-      "marketCap": 370486113454,
-      "rank": 46
-    },
-    {
       "code": "2360",
       "name": "致茂",
       "market": "TWSE",
-      "closeCents": 87000,
+      "closeCents": 89400,
       "issuedShares": 425245742,
-      "marketCap": 369963795540,
+      "marketCap": 380169693348,
+      "rank": 46
+    },
+    {
+      "code": "1301",
+      "name": "台塑",
+      "market": "TWSE",
+      "closeCents": 5900,
+      "issuedShares": 6365740781,
+      "marketCap": 375578706079,
       "rank": 47
     },
     {
       "code": "4904",
       "name": "遠傳",
       "market": "TWSE",
-      "closeCents": 10200,
+      "closeCents": 10100,
       "issuedShares": 3607705357,
-      "marketCap": 367985946414,
+      "marketCap": 364378241057,
       "rank": 48
-    },
-    {
-      "code": "3661",
-      "name": "世芯-KY",
-      "market": "TWSE",
-      "closeCents": 420000,
-      "issuedShares": 86383514,
-      "marketCap": 362810758800,
-      "rank": 49
-    },
-    {
-      "code": "1326",
-      "name": "台化",
-      "market": "TWSE",
-      "closeCents": 5940,
-      "issuedShares": 5861186291,
-      "marketCap": 348154465685,
-      "rank": 50
     },
     {
       "code": "8299",
       "name": "群聯",
       "market": "TPEx",
-      "closeCents": 156000,
+      "closeCents": 161000,
       "issuedShares": 221439247,
-      "marketCap": 345445225320,
-      "rank": 51
+      "marketCap": 356517187670,
+      "rank": 49
     },
     {
-      "code": "2207",
-      "name": "和泰車",
+      "code": "3661",
+      "name": "世芯-KY",
       "market": "TWSE",
-      "closeCents": 56400,
-      "issuedShares": 557102768,
-      "marketCap": 314205961152,
-      "rank": 52
+      "closeCents": 412500,
+      "issuedShares": 86383514,
+      "marketCap": 356331995250,
+      "rank": 50
+    },
+    {
+      "code": "1326",
+      "name": "台化",
+      "market": "TWSE",
+      "closeCents": 6010,
+      "issuedShares": 5861186291,
+      "marketCap": 352257296089,
+      "rank": 51
     },
     {
       "code": "2368",
       "name": "金像電",
       "market": "TWSE",
-      "closeCents": 58700,
+      "closeCents": 61200,
       "issuedShares": 532451280,
-      "marketCap": 312548901360,
-      "rank": 53
+      "marketCap": 325860183360,
+      "rank": 52
     },
     {
-      "code": "6223",
-      "name": "旺矽",
-      "market": "TPEx",
-      "closeCents": 297000,
-      "issuedShares": 97981309,
-      "marketCap": 291004487730,
-      "rank": 54
-    },
-    {
-      "code": "2615",
-      "name": "萬海",
+      "code": "2207",
+      "name": "和泰車",
       "market": "TWSE",
-      "closeCents": 10250,
-      "issuedShares": 2806146293,
-      "marketCap": 287629995033,
-      "rank": 55
+      "closeCents": 56300,
+      "issuedShares": 557102768,
+      "marketCap": 313648858384,
+      "rank": 53
     },
     {
       "code": "8046",
       "name": "南電",
       "market": "TWSE",
-      "closeCents": 44500,
+      "closeCents": 45950,
       "issuedShares": 646165487,
-      "marketCap": 287543641715,
+      "marketCap": 296913041277,
+      "rank": 54
+    },
+    {
+      "code": "6223",
+      "name": "旺矽",
+      "market": "TPEx",
+      "closeCents": 295500,
+      "issuedShares": 97981309,
+      "marketCap": 289534768095,
+      "rank": 55
+    },
+    {
+      "code": "2615",
+      "name": "萬海",
+      "market": "TWSE",
+      "closeCents": 10300,
+      "issuedShares": 2806146293,
+      "marketCap": 289033068179,
       "rank": 56
     },
     {
-      "code": "3529",
-      "name": "力旺",
-      "market": "TPEx",
-      "closeCents": 378500,
-      "issuedShares": 74686492,
-      "marketCap": 282688372220,
+      "code": "3036",
+      "name": "文曄",
+      "market": "TWSE",
+      "closeCents": 21450,
+      "issuedShares": 1346546851,
+      "marketCap": 288834299540,
       "rank": 57
     },
     {
       "code": "4958",
       "name": "臻鼎-KY",
       "market": "TWSE",
-      "closeCents": 26050,
+      "closeCents": 26250,
       "issuedShares": 1070598156,
-      "marketCap": 278890819638,
+      "marketCap": 281032015950,
       "rank": 58
     },
     {
       "code": "2801",
       "name": "彰銀",
       "market": "TWSE",
-      "closeCents": 2300,
+      "closeCents": 2295,
       "issuedShares": 12060197409,
-      "marketCap": 277384540407,
+      "marketCap": 276781530537,
       "rank": 59
+    },
+    {
+      "code": "6488",
+      "name": "環球晶",
+      "market": "TPEx",
+      "closeCents": 52400,
+      "issuedShares": 528113725,
+      "marketCap": 276731591900,
+      "rank": 60
+    },
+    {
+      "code": "3529",
+      "name": "力旺",
+      "market": "TPEx",
+      "closeCents": 367000,
+      "issuedShares": 74686492,
+      "marketCap": 274099425640,
+      "rank": 61
     },
     {
       "code": "2002",
@@ -553,115 +571,115 @@
       "closeCents": 1735,
       "issuedShares": 15734860997,
       "marketCap": 272999838298,
-      "rank": 60
-    },
-    {
-      "code": "6488",
-      "name": "環球晶",
-      "market": "TPEx",
-      "closeCents": 51600,
-      "issuedShares": 528113725,
-      "marketCap": 272506682100,
-      "rank": 61
+      "rank": 62
     },
     {
       "code": "3034",
       "name": "聯詠",
       "market": "TWSE",
-      "closeCents": 43850,
+      "closeCents": 43700,
       "issuedShares": 611511469,
-      "marketCap": 268147779157,
-      "rank": 62
-    },
-    {
-      "code": "3036",
-      "name": "文曄",
-      "market": "TWSE",
-      "closeCents": 19800,
-      "issuedShares": 1346546851,
-      "marketCap": 266616276498,
+      "marketCap": 267230511953,
       "rank": 63
     },
     {
       "code": "3044",
       "name": "健鼎",
       "market": "TWSE",
-      "closeCents": 47650,
+      "closeCents": 48200,
       "issuedShares": 525605898,
-      "marketCap": 250451210397,
+      "marketCap": 253342042836,
       "rank": 64
     },
     {
       "code": "2618",
       "name": "長榮航",
       "market": "TWSE",
-      "closeCents": 4570,
+      "closeCents": 4560,
       "issuedShares": 5400444335,
-      "marketCap": 246800306110,
+      "marketCap": 246260261676,
       "rank": 65
     },
     {
       "code": "3481",
       "name": "群創",
       "market": "TWSE",
-      "closeCents": 3070,
+      "closeCents": 3040,
       "issuedShares": 8024373337,
-      "marketCap": 246348261446,
+      "marketCap": 243940949445,
       "rank": 66
     },
     {
       "code": "5876",
       "name": "上海商銀",
       "market": "TWSE",
-      "closeCents": 4995,
+      "closeCents": 4955,
       "issuedShares": 4910219171,
-      "marketCap": 245265447591,
+      "marketCap": 243301359923,
       "rank": 67
+    },
+    {
+      "code": "3105",
+      "name": "穩懋",
+      "market": "TPEx",
+      "closeCents": 53700,
+      "issuedShares": 423940384,
+      "marketCap": 227655986208,
+      "rank": 68
     },
     {
       "code": "3293",
       "name": "鈊象",
       "market": "TPEx",
-      "closeCents": 81200,
+      "closeCents": 80300,
       "issuedShares": 281801560,
-      "marketCap": 228822866720,
-      "rank": 68
+      "marketCap": 226286652680,
+      "rank": 69
     },
     {
       "code": "3665",
       "name": "貿聯-KY",
       "market": "TWSE",
-      "closeCents": 114500,
+      "closeCents": 115000,
       "issuedShares": 195078405,
-      "marketCap": 223364773725,
-      "rank": 69
-    },
-    {
-      "code": "6770",
-      "name": "力積電",
-      "market": "TWSE",
-      "closeCents": 4725,
-      "issuedShares": 4710019546,
-      "marketCap": 222548423549,
+      "marketCap": 224340165750,
       "rank": 70
     },
     {
       "code": "4938",
       "name": "和碩",
       "market": "TWSE",
-      "closeCents": 8310,
+      "closeCents": 8380,
       "issuedShares": 2675443927,
-      "marketCap": 222329390334,
+      "marketCap": 224202201083,
       "rank": 71
     },
     {
-      "code": "3105",
-      "name": "穩懋",
-      "market": "TPEx",
-      "closeCents": 51800,
-      "issuedShares": 423940384,
-      "marketCap": 219601118912,
+      "code": "2313",
+      "name": "華通",
+      "market": "TWSE",
+      "closeCents": 17850,
+      "issuedShares": 1233820589,
+      "marketCap": 220236975137,
       "rank": 72
+    },
+    {
+      "code": "6770",
+      "name": "力積電",
+      "market": "TWSE",
+      "closeCents": 4665,
+      "issuedShares": 4710019546,
+      "marketCap": 219722411821,
+      "rank": 73
+    },
+    {
+      "code": "1519",
+      "name": "華城",
+      "market": "TWSE",
+      "closeCents": 61100,
+      "issuedShares": 347468929,
+      "marketCap": 212303515619,
+      "rank": 74
     },
     {
       "code": "5347",
@@ -670,169 +688,160 @@
       "closeCents": 11300,
       "issuedShares": 1878502192,
       "marketCap": 212270747696,
-      "rank": 73
-    },
-    {
-      "code": "2313",
-      "name": "華通",
-      "market": "TWSE",
-      "closeCents": 17100,
-      "issuedShares": 1233820589,
-      "marketCap": 210983320719,
-      "rank": 74
+      "rank": 75
     },
     {
       "code": "2609",
       "name": "陽明",
       "market": "TWSE",
-      "closeCents": 6020,
+      "closeCents": 6040,
       "issuedShares": 3492104270,
-      "marketCap": 210224677054,
-      "rank": 75
-    },
-    {
-      "code": "2449",
-      "name": "京元電子",
-      "market": "TWSE",
-      "closeCents": 16250,
-      "issuedShares": 1283882318,
-      "marketCap": 208630876675,
+      "marketCap": 210923097908,
       "rank": 76
     },
     {
       "code": "2912",
       "name": "統一超",
       "market": "TWSE",
-      "closeCents": 20000,
+      "closeCents": 20150,
       "issuedShares": 1039622255,
-      "marketCap": 207924451000,
+      "marketCap": 209483884383,
       "rank": 77
     },
     {
-      "code": "1519",
-      "name": "華城",
+      "code": "2449",
+      "name": "京元電子",
       "market": "TWSE",
-      "closeCents": 59000,
-      "issuedShares": 347468929,
-      "marketCap": 205006668110,
+      "closeCents": 16200,
+      "issuedShares": 1283882318,
+      "marketCap": 207988935516,
       "rank": 78
     },
     {
       "code": "1590",
       "name": "亞德客-KY",
       "market": "TWSE",
-      "closeCents": 100500,
+      "closeCents": 103000,
       "issuedShares": 199999998,
-      "marketCap": 200999997990,
+      "marketCap": 205999997940,
       "rank": 79
     },
     {
       "code": "3533",
       "name": "嘉澤",
       "market": "TWSE",
-      "closeCents": 177500,
+      "closeCents": 177000,
       "issuedShares": 112534691,
-      "marketCap": 199749076525,
+      "marketCap": 199186403070,
       "rank": 80
     },
     {
       "code": "3189",
       "name": "景碩",
       "market": "TWSE",
-      "closeCents": 35450,
+      "closeCents": 35750,
       "issuedShares": 526900160,
-      "marketCap": 186786106720,
+      "marketCap": 188366807200,
       "rank": 81
     },
     {
       "code": "1101",
       "name": "台泥",
       "market": "TWSE",
-      "closeCents": 2345,
+      "closeCents": 2425,
       "issuedShares": 7523181742,
-      "marketCap": 176418611850,
+      "marketCap": 182437157244,
       "rank": 82
-    },
-    {
-      "code": "2404",
-      "name": "漢唐",
-      "market": "TWSE",
-      "closeCents": 89900,
-      "issuedShares": 190586698,
-      "marketCap": 171337441502,
-      "rank": 83
     },
     {
       "code": "2376",
       "name": "技嘉",
       "market": "TWSE",
-      "closeCents": 23650,
+      "closeCents": 24100,
       "issuedShares": 719888886,
-      "marketCap": 170253721539,
+      "marketCap": 173493221526,
+      "rank": 83
+    },
+    {
+      "code": "2404",
+      "name": "漢唐",
+      "market": "TWSE",
+      "closeCents": 90500,
+      "issuedShares": 190586698,
+      "marketCap": 172480961690,
       "rank": 84
     },
     {
       "code": "8069",
       "name": "元太",
       "market": "TPEx",
-      "closeCents": 14300,
+      "closeCents": 14500,
       "issuedShares": 1155320105,
-      "marketCap": 165210775015,
+      "marketCap": 167521415225,
       "rank": 85
     },
     {
       "code": "5871",
       "name": "中租-KY",
       "market": "TWSE",
-      "closeCents": 9340,
+      "closeCents": 9410,
       "issuedShares": 1745649584,
-      "marketCap": 163043671146,
+      "marketCap": 164265625854,
       "rank": 86
-    },
-    {
-      "code": "2409",
-      "name": "友達",
-      "market": "TWSE",
-      "closeCents": 2150,
-      "issuedShares": 7547098972,
-      "marketCap": 162262627898,
-      "rank": 87
     },
     {
       "code": "2834",
       "name": "臺企銀",
       "market": "TWSE",
-      "closeCents": 1555,
+      "closeCents": 1560,
       "issuedShares": 10398326179,
-      "marketCap": 161693972083,
-      "rank": 88
+      "marketCap": 162213888392,
+      "rank": 87
     },
     {
-      "code": "6274",
-      "name": "台燿",
-      "market": "TPEx",
-      "closeCents": 50900,
-      "issuedShares": 299509343,
-      "marketCap": 152450255587,
-      "rank": 89
-    },
-    {
-      "code": "6526",
-      "name": "達發",
+      "code": "2409",
+      "name": "友達",
       "market": "TWSE",
-      "closeCents": 90400,
-      "issuedShares": 167505554,
-      "marketCap": 151425020816,
-      "rank": 90
+      "closeCents": 2120,
+      "issuedShares": 7547098972,
+      "marketCap": 159998498206,
+      "rank": 88
     },
     {
       "code": "3702",
       "name": "大聯大",
       "market": "TWSE",
-      "closeCents": 8750,
+      "closeCents": 9470,
       "issuedShares": 1682278898,
-      "marketCap": 147199403575,
+      "marketCap": 159311811641,
+      "rank": 89
+    },
+    {
+      "code": "6274",
+      "name": "台燿",
+      "market": "TPEx",
+      "closeCents": 52000,
+      "issuedShares": 299509343,
+      "marketCap": 155744858360,
+      "rank": 90
+    },
+    {
+      "code": "6213",
+      "name": "聯茂",
+      "market": "TWSE",
+      "closeCents": 40750,
+      "issuedShares": 363562218,
+      "marketCap": 148151603835,
       "rank": 91
+    },
+    {
+      "code": "6526",
+      "name": "達發",
+      "market": "TWSE",
+      "closeCents": 87100,
+      "issuedShares": 167505554,
+      "marketCap": 145897337534,
+      "rank": 92
     },
     {
       "code": "1802",
@@ -841,51 +850,42 @@
       "closeCents": 5000,
       "issuedShares": 2908060800,
       "marketCap": 145403040000,
-      "rank": 92
+      "rank": 93
     },
     {
       "code": "2356",
       "name": "英業達",
       "market": "TWSE",
-      "closeCents": 3980,
+      "closeCents": 4000,
       "issuedShares": 3587475066,
-      "marketCap": 142781507627,
-      "rank": 93
-    },
-    {
-      "code": "6213",
-      "name": "聯茂",
-      "market": "TWSE",
-      "closeCents": 39200,
-      "issuedShares": 363562218,
-      "marketCap": 142516389456,
+      "marketCap": 143499002640,
       "rank": 94
-    },
-    {
-      "code": "1402",
-      "name": "遠東新",
-      "market": "TWSE",
-      "closeCents": 2655,
-      "issuedShares": 5352875227,
-      "marketCap": 142118837277,
-      "rank": 95
     },
     {
       "code": "6239",
       "name": "力成",
       "market": "TWSE",
-      "closeCents": 18650,
+      "closeCents": 18900,
       "issuedShares": 759146634,
-      "marketCap": 141580847241,
+      "marketCap": 143478713826,
+      "rank": 95
+    },
+    {
+      "code": "1402",
+      "name": "遠東新",
+      "market": "TWSE",
+      "closeCents": 2665,
+      "issuedShares": 5352875227,
+      "marketCap": 142654124800,
       "rank": 96
     },
     {
       "code": "1504",
       "name": "東元",
       "market": "TWSE",
-      "closeCents": 5930,
+      "closeCents": 5980,
       "issuedShares": 2376440684,
-      "marketCap": 140922932561,
+      "marketCap": 142111152903,
       "rank": 97
     },
     {
@@ -898,21 +898,21 @@
       "rank": 98
     },
     {
-      "code": "6285",
-      "name": "啟碁",
+      "code": "2049",
+      "name": "上銀",
       "market": "TWSE",
-      "closeCents": 28200,
-      "issuedShares": 493309039,
-      "marketCap": 139113148998,
+      "closeCents": 39450,
+      "issuedShares": 353792240,
+      "marketCap": 139571038680,
       "rank": 99
     },
     {
-      "code": "3081",
-      "name": "聯亞",
-      "market": "TPEx",
-      "closeCents": 134500,
-      "issuedShares": 101869004,
-      "marketCap": 137013810380,
+      "code": "6139",
+      "name": "亞翔",
+      "market": "TWSE",
+      "closeCents": 59200,
+      "issuedShares": 235575724,
+      "marketCap": 139460828608,
       "rank": 100
     }
   ]
